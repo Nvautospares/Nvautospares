@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NV Automobiles | Full Spare Parts Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="top-help">
+      Need Help? Email: <a href="mailto:nvspares@gmail.com">nvspares@gmail.com</a> | <a href="mailto:nvautomobiles@yahoo.com">nvautomobiles@yahoo.com</a>
+    </div>
+    <div class="brand-wrap">
+      <img src="logo.png" alt="NV Automobiles Logo" class="logo" />
+      <div>
+        <h1>NV Automobiles</h1>
+        <p>Started in 1998 • 200+ Happy Customers</p>
+      </div>
+    </div>
+    <div class="hero-copy">
+      <h2>Automobile Spares E-commerce + GST Invoice Order System</h2>
+      <p>Search items, add to cart, generate GST invoice, and send owner/customer WhatsApp and email drafts instantly.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="panel-head">
+        <h3>Item Catalog</h3>
+        <p>Imported from your workshop sheet.</p>
+      </div>
+      <div class="catalog-tools">
+        <input id="searchBox" placeholder="Search by item name or code" />
+        <span id="catalogCount"></span>
+      </div>
+      <div id="productList" class="product-grid"></div>
+      <div class="load-more-wrap">
+        <button id="loadMoreBtn" type="button">Load More Items</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h3>Customer Order Form</h3>
+      </div>
+      <form id="orderForm" class="order-form">
+        <label>Name<input type="text" id="customerName" required /></label>
+        <label>Number<input type="tel" id="customerNumber" required /></label>
+        <label>GSTIN<input type="text" id="customerGstin" required /></label>
+        <label>Address<input type="text" id="customerAddress" required /></label>
+        <label>Email Address<input type="email" id="customerEmail" required /></label>
+        <label>Mode Of Transportation<input type="text" id="transportMode" required placeholder="Road / Rail / Air" /></label>
+        <button type="submit">Generate Invoice & Notifications</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h3>Cart + Editable GST Invoice</h3>
+      </div>
+      <div id="invoiceWrap"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Owner WhatsApp: 9449830915 | Payment after confirmation on GPay: 9448061920</p>
+  </footer>
+
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
